@@ -21,8 +21,8 @@ PROCEDURE
 
 4. Create a sketch on the top surface of the rectangle. Draw the required projections using the Line command, finish the sketch and extrude it.
 
-<img width="1077" height="711" alt="WhatsApp Image 2026-12-01 at 8 21 06 PM" src="https://github.com/user-attachments/assets/239209e7-624e-497a-ae63-4fda1a75f828" />
-
+ 
+<img width="1333" height="812" alt="WhatsApp Image 2026-12-01 at 8 21 08 PM" src="https://github.com/user-attachments/assets/876d127b-c2ee-47a5-b0a5-8a45e2becdfd" />
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
